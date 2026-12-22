@@ -20,7 +20,7 @@
 
 ## ⚡ About Me
 
-<img align="right" alt="Futility 3D Artwork by Anush" width="260" src="./final_poster_ribcage_rev1.jpg">
+<img align="right" alt="Futility 3D Artwork by Anush" width="260" src="./final_poster_ribcage_rev1.png">
 
 🎓 **Final-year B.Tech Student** in CSE (Cybersecurity & Blockchain) with a Minor in Robotics & Automation at **SASTRA Deemed University** (CGPA: 8.47).
 
@@ -101,10 +101,10 @@ Developed a multi-stage insider threat system combining Isolation Forests, XGBoo
 
 <p align="center">
   <a href="https://www.behance.net/gallery/227599563/Sony-Earbuds-Visualization">
-    <img src="./earbuds.jpg" alt="Sony Earbuds Visualization 1" width="49%" />
+    <img src="./earbuds.png" alt="Sony Earbuds Visualization 1" width="49%" />
   </a>
   <a href="https://www.behance.net/gallery/227599563/Sony-Earbuds-Visualization">
-    <img src="./earbuds2.jpg" alt="Sony Earbuds Visualization 2" width="49%" />
+    <img src="./earbuds2.png" alt="Sony Earbuds Visualization 2" width="49%" />
   </a>
 </p>
 
