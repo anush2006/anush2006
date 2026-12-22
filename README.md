@@ -1,26 +1,26 @@
-<!-- Animated Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,100:4FACFE&height=200&section=header&text=Anush%20Nagarajan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%2FML%20%7C%20Secure%20Systems&descAlignY=58&descSize=18" width="100%" />
-</p>
+<div align="center">
+  <h1>Anush Nagarajan</h1>
+  <p><b>Cybersecurity &nbsp;|&nbsp; AI/ML &nbsp;|&nbsp; Secure Systems &nbsp;|&nbsp; 3D Visualization</b></p>
+</div>
 
 <!-- Animated Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Anush+Nagarajan;B.Tech+in+Cybersecurity+%26+Blockchain;Data+Analyst+Intern+%40+Roche;Ex+AI%2FML+Intern+%40+CONTUS+Tech;Projects+Lead+%40+SALVO+AI+Club;Building+Secure+AI+%26+Anomaly+Detection+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=E6EDF3&center=true&vCenter=true&width=650&lines=B.Tech+in+Cybersecurity+%26+Blockchain+%40+SASTRA;Data+Analyst+Intern+%40+Roche;Ex+AI%2FML+Intern+%40+CONTUS+Tech;Projects+Lead+%40+SALVO+AI+Club;Building+Secure+AI+%26+3D+Visualizations" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-blue?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Data%20Analyst%20Intern%20%40%20Roche-0066CC?style=for-the-badge&logo=roche&logoColor=white" />
-  <img src="https://img.shields.io/badge/University-SASTRA%20University-9C27B0?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-161B22?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Data%20Analyst%20Intern%20%40%20Roche-161B22?style=for-the-badge&logo=roche&logoColor=white" />
+  <img src="https://img.shields.io/badge/University-SASTRA%20University-161B22?style=for-the-badge&logo=academia&logoColor=white" />
 </p>
 
 ---
 
 ## ⚡ About Me
 
-<img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img align="right" alt="Futility 3D Artwork by Anush" width="260" src="./final_poster_ribcage_rev1.jpg">
 
 🎓 **Final-year B.Tech Student** in CSE (Cybersecurity & Blockchain) with a Minor in Robotics & Automation at **SASTRA Deemed University** (CGPA: 8.47).
 
@@ -31,6 +31,7 @@
 - 🚀 **Currently:** Data Analyst Intern at **Roche** & building secure intelligent retrieval systems.
 - 🔬 **Research Interests:** Unsupervised Anomaly Detection, Temporal Behavioral Drift, Encrypted RAG.
 - 💬 **Ask me about:** Python, DPAPI & Fernet, LLM Quantization, RedRVFL networks, & Docker.
+- 🎨 **Outside of code:** I create 3D product visualizations and concept art in **Blender** *(including the render on the right)*.
 - ⚡ **Fun fact:** I train randomized recurrent networks without backpropagation for ultra-fast time-series processing!
 
 <br clear="right"/>
@@ -46,7 +47,7 @@
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Shell Scripting](https://img.shields.io/badge/Shell%20Script-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) |
 | **Security & Crypto** | ![Cryptography](https://img.shields.io/badge/DPAPI%20%2F%20Fernet-00B4D8?style=for-the-badge&logo=security&logoColor=white) ![Secure Lifecycles](https://img.shields.io/badge/Secure%20Data%20Lifecycles-20B2AA?style=for-the-badge&logo=lock&logoColor=white) ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF0055?style=for-the-badge&logo=shield&logoColor=white) |
 | **AI & Machine Learning** | ![RAG](https://img.shields.io/badge/RAG%20%2F%20LLAMA-00C853?style=for-the-badge&logo=meta&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Quantization](https://img.shields.io/badge/LLM%20Quantization-7B1FA2?style=for-the-badge&logo=huggingface&logoColor=white) |
-| **Web & Infrastructure** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux CLI](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
+| **Web, Infra & 3D** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux CLI](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white) |
 
 </div>
 
@@ -96,6 +97,23 @@ Developed a multi-stage insider threat system combining Isolation Forests, XGBoo
 
 ---
 
+## 🎨 3D Art & Product Visualization
+
+<p align="center">
+  <a href="https://www.behance.net/gallery/227599563/Sony-Earbuds-Visualization">
+    <img src="./earbuds.jpg" alt="Sony Earbuds Visualization 1" width="49%" />
+  </a>
+  <a href="https://www.behance.net/gallery/227599563/Sony-Earbuds-Visualization">
+    <img src="./earbuds2.jpg" alt="Sony Earbuds Visualization 2" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Sony Earbuds 3D Product Visualization (Blender)</b> — <a href="https://www.behance.net/gallery/227599563/Sony-Earbuds-Visualization">View Full Project on Behance →</a>
+</p>
+
+---
+
 ## 📊 GitHub Metrics & Activity
 
 <p align="center">
@@ -116,6 +134,9 @@ Developed a multi-stage insider threat system combining Isolation Forests, XGBoo
 <a href="https://www.linkedin.com/in/anush-nagarajan-abaa03300/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+<a href="https://www.behance.net/gallery/227599563/Sony-Earbuds-Visualization">
+  <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
+</a>
 <a href="mailto:anush.nr@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
@@ -128,8 +149,3 @@ Developed a multi-stage insider threat system combining Isolation Forests, XGBoo
 ⚡ *“Building secure, resilient systems at the intersection of AI, Cryptography, and Automation.”* ⚡
 
 </div>
-
-<!-- Animated Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,100:4FACFE&height=120&section=footer" width="100%" />
-</p>
