@@ -1,42 +1,39 @@
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/anush2006/anush2006/main/banner.gif" alt="Anush Nagarajan | CyberSecurity & AI Banner" width="100%">
-</h1>
+<!-- Animated Wave Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,100:4FACFE&height=200&section=header&text=Anush%20Nagarajan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%2FML%20%7C%20Secure%20Systems&descAlignY=58&descSize=18" width="100%" />
+</p>
 
+<!-- Animated Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F2FE&center=true&vCenter=true&width=600&lines=Hi+there!+👋+I'm+Anush+Nagarajan;B.Tech+in+Cybersecurity+%26+Blockchain;AI%2FML+Intern+@+CONTUS+Tech;Data+Analyst+Intern+@+Roche;Projects+Lead+@+SALVO+AI+Club;Building+Secure+AI+%26+Anomaly+Detection+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Anush+Nagarajan;B.Tech+in+Cybersecurity+%26+Blockchain;Data+Analyst+Intern+%40+Roche;Ex+AI%2FML+Intern+%40+CONTUS+Tech;Projects+Lead+%40+SALVO+AI+Club;Building+Secure+AI+%26+Anomaly+Detection+Systems" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-blue?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Data%20Analyst%20Intern%20%40%20Roche-0066CC?style=for-the-badge&logo=roche&logoColor=white" />
-  <img src="https://img.shields.io/badge/University-SASTRA%20University-9C27B0?style=for-the-badge&logo=education&logoColor=white" />
+  <img src="https://img.shields.io/badge/University-SASTRA%20University-9C27B0?style=for-the-badge&logo=academia&logoColor=white" />
 </p>
 
-<hr />
+---
 
 ## ⚡ About Me
 
-<table border="0">
-  <tr>
-    <td width="60%" valign="top">
-      <p>🎓 <strong>Final-year B.Tech Student</strong> in CSE (Cybersecurity & Blockchain) with a Minor in Robotics & Automation at <strong>SASTRA Deemed University</strong> (CGPA: 8.47).</p>
-      <p>🛡️ Specialized in <strong>Cybersecurity, Cryptographic Protocols, and Secure AI/ML Systems</strong>. Passionate about building production-aligned prototypes with enterprise-grade security constraints.</p>
-      <p>💡 <strong>Projects Lead & Advisor</strong> @ SALVO AI Club of SASTRA, mentoring teams on LLM workflows, prompt engineering, and model quantization.</p>
-      
-      <ul>
-        <li>🚀 <b>Currently:</b> Working as Data Analyst Intern at <strong>Roche</strong> & building secure intelligent retrieval systems.</li>
-        <li>🔬 <b>Research Interests:</b> Unsupervised Anomaly Detection, Temporal Behavioral Drift, Encrypted RAG.</li>
-        <li>💬 <b>Ask me about:</b> Python, DPAPI & Fernet, LLM Quantization, RedRVFL networks, & Docker.</li>
-        <li>⚡ <b>Fun fact:</b> I train randomized recurrent networks without backpropagation for ultra-fast time-series processing!</li>
-      </ul>
-    </td>
-    <td width="40%" valign="top" align="center">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3N2ZHlmb3N4aXp6Yno3M2oxYThwYXp5amExbmE2c3NscWhsZGtlYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfZ2lmeSZjdD1z/SWnS8qV74ZJgq7h0y6/giphy.gif" width="100%" alt="Developer coding illustration" />
-    </td>
-  </tr>
-</table>
+<img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
+🎓 **Final-year B.Tech Student** in CSE (Cybersecurity & Blockchain) with a Minor in Robotics & Automation at **SASTRA Deemed University** (CGPA: 8.47).
+
+🛡️ Specialized in **Cybersecurity, Cryptographic Protocols, and Secure AI/ML Systems**, building production-aligned prototypes under enterprise security constraints.
+
+💡 **Projects Lead & Advisor** @ SALVO AI Club of SASTRA, mentoring teams on LLM workflows, prompt engineering, and model quantization.
+
+- 🚀 **Currently:** Data Analyst Intern at **Roche** & building secure intelligent retrieval systems.
+- 🔬 **Research Interests:** Unsupervised Anomaly Detection, Temporal Behavioral Drift, Encrypted RAG.
+- 💬 **Ask me about:** Python, DPAPI & Fernet, LLM Quantization, RedRVFL networks, & Docker.
+- ⚡ **Fun fact:** I train randomized recurrent networks without backpropagation for ultra-fast time-series processing!
+
+<br clear="right"/>
 
 ---
 
@@ -57,7 +54,6 @@
 
 ## 📂 Featured Projects
 
-<!-- Project 1 -->
 <details open>
 <summary><b>🚨 Unsupervised Anomaly Detection using Shared-Encoder Multi-Decoder Autoencoders</b></summary>
 <br />
@@ -68,18 +64,16 @@ Designed an unsupervised anomaly detection system for rotating machinery using v
 </blockquote>
 </details>
 
-<!-- Project 2 -->
 <details open>
 <summary><b>🛡️ Citation-Grounded RAG System with Encrypted Storage</b></summary>
 <br />
 <blockquote>
 Built an end-to-end Retrieval-Augmented Generation (RAG) system with prompt-level grounding, block-level source attribution, and dual encrypted storage variants secured by DPAPI-backed key management and Fernet.
 <br />
-📦 High-Security Enterprise Prototype | 🛠️ Python, LLAMA, DPAPI, Fernet Encryption, FAISS, Tesseract OCR
+📦 <a href="https://github.com/anush2006/encrypted-rag-qa-machine">View Repository</a> | 🛠️ Python, LLAMA, DPAPI, Fernet Encryption, FAISS, Tesseract OCR
 </blockquote>
 </details>
 
-<!-- Project 3 -->
 <details open>
 <summary><b>📈 Recurrent Ensemble Random Vector Functional Link Network (RedRVFL)</b></summary>
 <br />
@@ -90,7 +84,6 @@ Implemented randomized LSTM feature extraction with frozen weights to model temp
 </blockquote>
 </details>
 
-<!-- Project 4 -->
 <details open>
 <summary><b>🔍 Insider Threat Detection (InsiEDR) using Multi-Stage ML & RedRVFL</b></summary>
 <br />
@@ -130,14 +123,13 @@ Developed a multi-stage insider threat system combining Isolation Forests, XGBoo
   <img src="https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<br />
-<br />
+<br /><br />
 
 ⚡ *“Building secure, resilient systems at the intersection of AI, Cryptography, and Automation.”* ⚡
 
-<br />
-
-<!-- Animated Contribution Snake -->
-<img src="https://raw.githubusercontent.com/anush2006/anush2006/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-
 </div>
+
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,100:4FACFE&height=120&section=footer" width="100%" />
+</p>
